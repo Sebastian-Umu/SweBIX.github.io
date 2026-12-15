@@ -13,7 +13,7 @@ Upcoming fikas and other events:
 
 *Online, every 3 months, max. 1 hour, for members ([join us](/#join-us))*
 
-We get together to catch up, learn from each other, discuss ongoing work, and align our efforts. The chair (rotating) polls for a date, puts together an agenda, and creates a calendar event. After welcoming new members and sharing news and opportunities, we pick up on updates posted in Zulip: anyone with an update or an idea for teaming up gets the floor. If someone has something to show, there's room for that too. Any remaining time is yours for questions, ideas, and feedback, before we wrap up and pick the next chair.
+We get together to catch up, learn from each other, discuss ongoing work, and align our efforts. The chair (rotating) polls for a date, puts together an agenda, and moderates the meeting. After welcoming new members and sharing news and opportunities, we pick up on updates posted in Zulip: anyone with an update or an idea for teaming up gets the floor. If someone has something to show, there's room for that too. Any remaining time is yours for questions, ideas, and feedback, before we wrap up and pick the next chair.
 
 No slides, no recordings. Notes are kept in the members' [HackMD team](https://hackmd.io/team/swebix) (private). Local in-person satellite meetups and additional topic calls are welcome.
 
