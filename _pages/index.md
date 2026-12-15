@@ -21,4 +21,4 @@ Then you're one of us, and we'd love to have you! To join:
 
 1. [Open a pull request](https://github.com/SweBIX/SweBIX.github.io/new/main/_members) with a copy of the [member template](https://raw.githubusercontent.com/SweBIX/SweBIX.github.io/refs/heads/main/_members/_template.md).
 2. Ask an [existing member](/members/) to endorse your pull request.
-3. Once the pull request is merged, we'll add you to our [GitHub organization](https://github.com/SweBIX), image.sc [Zulip channel](https://imagesc.zulipchat.com/#narrow/channel/658147-SweBIX), and [HackMD team](https://hackmd.io/team/swebix).
+3. Once your pull request is merged, we'll add you to our [GitHub organization](https://github.com/SweBIX) and [Zulip channel](https://imagesc.zulipchat.com/#narrow/channel/658147-SweBIX) (private).
